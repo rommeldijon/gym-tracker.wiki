@@ -131,4 +131,4 @@ Allow users to access the app from multiple devices and sync their workouts.
 
 ---
 
-*Last updated: {{REPLACE_WITH_DATE}}*
+*Last updated: {{7/14/2025}}*
